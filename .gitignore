@@ -1,0 +1,30 @@
+# Compiled output & build directories
+target/
+build/
+bin/
+
+# Screenshots & Generated Reports
+*.png
+*.csv
+*.log
+test-output/
+
+# IntelliJ IDEA (полное игнорирование настроек IDE)
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Eclipse
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings/
+
+# VS Code
+.vscode/
+
+# OS Generated Files
+.DS_Store
+Thumbs.db
